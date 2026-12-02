@@ -3,6 +3,9 @@
 一棵纯前端的圣诞树：Canvas 2D 粒子螺旋树体 + 立体灯串 + 飘雪 + 烟花交互。
 单文件、零依赖、无构建步骤，打开 `index.html` 就能跑。
 
+![preview](preview.png)
+
+
 ## 在线预览
 
 https://cxy624211-eng.github.io/Christmas-tree-v17.6/
